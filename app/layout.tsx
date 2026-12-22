@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export default function RootLayout({children}:{children:React.ReactNode}) {
   return <html lang="en"><body>
     <Enhancements />
-    <div className="top"><div className="wrap">Specialists in air conditioning care <span><a href="tel:+916383240528">+91 63832 40528</a> · <a href="mailto:coolservicegsa@gmail.com">coolservicegsa@gmail.com</a></span></div></div>
+    <div className="top"><div className="wrap">AC service enquiries: 9 AM – 8 PM <span><a href="tel:+916383240528">+91 63832 40528</a> · <a href="mailto:coolservicegsa@gmail.com">coolservicegsa@gmail.com</a></span></div></div>
     <header><div className="wrap nav">
       <Link href="/" className="logo" aria-label="GSA Cool Service home"><img className="brand-logo" src="/images/gsa-logo.png" alt="GSA Cool Service" /></Link>
       <button className="menu-toggle" type="button" aria-label="Toggle navigation" aria-controls="main-nav" aria-expanded="false">☰</button>
