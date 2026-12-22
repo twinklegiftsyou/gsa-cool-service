@@ -15,3 +15,39 @@ footer{background:#041e42;color:#d7e8fa;padding:60px 0 20px}.foot{display:grid;g
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1)}.reveal.is-visible{opacity:1;transform:translateY(0)}.hero .content{animation:heroIn .9s both}.hero .eyebrow{animation:heroIn .7s .08s both}.hero h1{animation:heroIn .8s .16s both}.hero p{animation:heroIn .8s .25s both}.hero .actions{animation:heroIn .8s .34s both}@keyframes heroIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 @media(max-width:850px){.work-gallery{grid-template-columns:repeat(3,1fr)}.work-gallery img{height:180px}.wrap{width:calc(100% - 38px)}.nav{height:92px}.brand-logo{width:102px}.menu-toggle{display:block}nav{display:none;position:absolute;top:92px;left:0;right:0;padding:20px;background:#fff;box-shadow:0 18px 28px #07366f18;flex-direction:column;align-items:stretch;gap:0}nav.open{display:flex}nav a{padding:13px 4px}nav .navbtn{margin-top:8px}.hero{min-height:630px}.intro,.feature,.contactgrid{grid-template-columns:1fr;gap:28px}.section{padding:75px 0}.grid{grid-template-columns:repeat(2,1fr)}.feature .photo{min-height:300px}.feature .copy{padding:50px 30px}.steps{grid-template-columns:1fr 1fr}.locations{grid-template-columns:1fr}.cta .wrap{display:block}.cta .btn{margin-top:18px}.foot{grid-template-columns:1fr 1fr}.foot>div:first-child{grid-column:1/-1}}
 @media(max-width:520px){.brand-logo{width:96px}.city-gallery{grid-template-columns:1fr}.city-gallery img{height:220px}.work-gallery{grid-template-columns:repeat(2,1fr)}.work-gallery img{height:150px}.wrap{width:calc(100% - 32px)}.top .wrap{display:block}.top span{display:block;margin-top:2px}.hero{min-height:610px}.hero .content{padding:80px 0}.hero h1,.location h1{font-size:clamp(43px,13vw,60px)}.hero p{font-size:15px}.proof{gap:12px;display:grid}.grid,.steps,.list{grid-template-columns:1fr}.service{min-height:0}.feature .copy{padding:42px 22px}.location .content{padding:75px 0}.form{padding:24px}.foot{grid-template-columns:1fr}.foot>div:first-child{grid-column:auto}.float{width:54px;height:54px;right:15px;bottom:15px}}
+
+
+/* City service pages: consistent image cards and readable layout */
+.service-detail-section{background:#f4f8fc;padding:76px 0}
+.service-detail-section .wrap{max-width:1180px}
+.service-intro{max-width:780px;font-size:16px;line-height:1.75;margin:0 0 32px}
+.service-detail-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch;margin-top:34px}
+.service-detail-card{display:flex;flex-direction:column;min-width:0;height:100%;overflow:hidden;background:#fff;border:1px solid #e0eaf2;border-radius:18px;box-shadow:0 8px 26px rgba(7,54,111,.07);transition:transform .25s ease,box-shadow .25s ease}
+.service-detail-card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(7,54,111,.12)}
+.service-detail-card img{display:block;width:100%;height:220px;min-height:220px;max-height:220px;object-fit:cover;object-position:center}
+.service-detail-card>div{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:22px;flex:1}
+.service-detail-card span{font-size:10px;line-height:1.4;letter-spacing:.13em;font-weight:800;color:#e87516}
+.service-detail-card h3{font:800 19px/1.3 Manrope,sans-serif;color:#07366f;margin:0}
+.service-detail-card p{font:14px/1.65 'DM Sans',sans-serif;color:#64758a;margin:0}
+.service-process{background:#fff;padding:80px 0}
+.service-timeline{max-width:780px;margin:38px auto 48px;position:relative}
+.service-timeline:before{content:'';position:absolute;left:25px;top:22px;bottom:26px;width:2px;background:linear-gradient(#08a6df,#d9eaf4)}
+.timeline-item{display:grid;grid-template-columns:52px minmax(0,1fr);gap:20px;position:relative;padding:0 0 30px;animation:timelineIn .7s both}
+.timeline-item>b{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:#07366f;color:#fff;border:5px solid #e9f8ff;z-index:1;font:800 12px Manrope}
+.timeline-item h3{margin:3px 0 6px;font:800 19px Manrope;color:#07366f}
+.timeline-item p{margin:0;color:#64758a;line-height:1.65}
+.booking-chat{max-width:560px;margin:0 auto;background:#f3f8fc;border:1px solid #dce8f2;border-radius:22px;overflow:hidden;box-shadow:0 14px 40px rgba(7,54,111,.10)}
+.chat-head{display:flex;align-items:center;gap:12px;background:#06244d;color:#fff;padding:17px 20px}
+.chat-dot{width:11px;height:11px;border-radius:50%;background:#4ee19a;box-shadow:0 0 0 5px rgba(78,225,154,.12)}
+.chat-head strong,.chat-head small{display:block}.chat-head small{font-size:11px;color:#bdd3e9;margin-top:2px}
+.chat-body{padding:22px;display:flex;flex-direction:column;gap:12px}
+.chat-bubble{max-width:85%;padding:12px 15px;border-radius:16px;font-size:13px;line-height:1.5;box-shadow:0 4px 14px rgba(7,54,111,.06);animation:chatPop .55s both}
+.chat-bubble:nth-child(2){animation-delay:.5s}.chat-bubble:nth-child(3){animation-delay:1s}.chat-bubble:nth-child(4){animation-delay:1.5s}
+.chat-bubble.customer{align-self:flex-end;background:#d9f5e5;color:#174d35;border-bottom-right-radius:4px}
+.chat-bubble.team{align-self:flex-start;background:#fff;color:#102c4c;border-bottom-left-radius:4px}
+.chat-cta{display:block;text-align:center;background:#16a34a;color:#fff;font-weight:800;padding:15px}.chat-cta:hover{background:#128c3e;color:#fff}
+@keyframes timelineIn{from{opacity:0;transform:translateX(-16px)}to{opacity:1;transform:translateX(0)}}
+@keyframes chatPop{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(max-width:900px){.service-detail-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.service-detail-card img{height:200px;min-height:200px;max-height:200px}}
+@media(max-width:560px){.service-detail-section{padding:54px 0}.service-detail-grid{grid-template-columns:minmax(0,1fr);gap:18px}.service-detail-card img{height:220px;min-height:220px;max-height:220px}.service-detail-card>div{padding:19px}.service-detail-card h3{font-size:18px}.service-timeline{margin-top:28px}.timeline-item{gap:13px}.chat-body{padding:16px}}
+@media(prefers-reduced-motion:reduce){.timeline-item,.chat-bubble{animation:none}.service-detail-card{transition:none}}
