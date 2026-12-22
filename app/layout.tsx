@@ -15,7 +15,7 @@ export default function RootLayout({children}:{children:React.ReactNode}) {
     <Enhancements />
     <div className="top"><div className="wrap">Specialists in air conditioning care <span><a href="tel:+916383240528">+91 63832 40528</a> · <a href="mailto:coolservicegsa@gmail.com">coolservicegsa@gmail.com</a></span></div></div>
     <header><div className="wrap nav">
-      <Link href="/" className="logo" aria-label="GSA Cool Service home"><span className="logo-mark" aria-hidden="true">❄</span><span className="logo-word">GSA <i>COOL</i><small>SERVICE & REPAIR</small></span></Link>
+      <Link href="/" className="logo" aria-label="GSA Cool Service home"><img src="/images/gsa-logo.png" alt="GSA Cool Service" width="180" height="54" style={{objectFit:"contain"}}/></Link>
       <button className="menu-toggle" type="button" aria-label="Toggle navigation" aria-controls="main-nav" aria-expanded="false">☰</button>
       <nav id="main-nav"><Link href="/">Home</Link><Link href="/ac-service-villupuram">Villupuram</Link><Link href="/ac-service-pondicherry">Pondicherry</Link><Link href="/contact">Contact</Link><a className="navbtn" href="https://wa.me/916383240528?text=Hello%20GSA%20Cool%20Service%2C%20I%20would%20like%20to%20enquire.">Book a service <span aria-hidden="true">↗</span></a></nav>
     </div></header>
