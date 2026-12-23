@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Script from "next/script";
 import Enhancements from "./components/Enhancements";
 import "./globals.css";
 
@@ -12,6 +13,13 @@ export const metadata: Metadata = {
 
 export default function RootLayout({children}:{children:React.ReactNode}) {
   return <html lang="en"><body>
+    <Script src="https://www.googletagmanager.com/gtag/js?id=AW-18143745241" strategy="afterInteractive" />
+    <Script id="google-ads-tag" strategy="afterInteractive">{`
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){window.dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'AW-18143745241');
+    `}</Script>
     <Enhancements />
     <div className="top"><div className="wrap">AC service enquiries: 9 AM – 8 PM <span><a href="tel:+916383240528">+91 63832 40528</a> · <a href="mailto:coolservicegsa@gmail.com">coolservicegsa@gmail.com</a></span></div></div>
     <header><div className="wrap nav">
