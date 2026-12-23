@@ -84,3 +84,11 @@ footer{background:#041e42;color:#d7e8fa;padding:60px 0 20px}.foot{display:grid;g
 .footer-socials a:hover{background:#1877F2;border-color:#1877F2;color:#fff;transform:translateY(-3px)}
 .footer-socials a:last-child:hover{background:#E1306C;border-color:#E1306C}
 .footer-socials svg{width:23px;height:23px;display:block}
+
+/* Separate, highlighted developer credit on the opposite side */
+.copyright{font-size:12px}
+.copyright-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;width:100%}
+.footer-credit{display:inline-flex;align-items:center;gap:5px;color:#c7d8eb;font-weight:600;white-space:nowrap}
+.footer-credit a{color:#ffad60;font-weight:800;letter-spacing:.01em;transition:color .2s}
+.footer-credit a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:560px){.copyright-inner{flex-direction:column;align-items:flex-start;gap:9px}.footer-credit{white-space:normal}}
