@@ -13,6 +13,12 @@ export const metadata: Metadata = {
 
 export default function RootLayout({children}:{children:React.ReactNode}) {
   return <html lang="en"><body>
+    <Script id="google-tag-manager" strategy="afterInteractive">{`
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    `}</Script>
+    <Script src="https://www.googletagmanager.com/gtm.js?id=GTM-M3M25FN3" strategy="afterInteractive" />
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M3M25FN3" height="0" width="0" style={{display:"none",visibility:"hidden"}} title="Google Tag Manager" /></noscript>
     <Script src="https://www.googletagmanager.com/gtag/js?id=AW-18143745241" strategy="afterInteractive" />
     <Script id="google-ads-tag" strategy="afterInteractive">{`
       window.dataLayer = window.dataLayer || [];
